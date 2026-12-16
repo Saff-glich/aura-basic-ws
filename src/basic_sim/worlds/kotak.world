@@ -1,0 +1,61 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+  <world name="default">
+    <scene><ambient>0.5 0.5 0.5 1</ambient><shadows>false</shadows></scene>
+    <light name="sun" type="directional">
+      <cast_shadows>false</cast_shadows>
+      <diffuse>0.85 0.85 0.85 1</diffuse>
+      <direction>-0.4 0.2 -1</direction>
+    </light>
+    <model name="ground_plane">
+      <static>true</static>
+      <link name="ground">
+        <collision name="ground_collision">
+          <geometry><plane><normal>0 0 1</normal><size>30 30</size></plane></geometry>
+        </collision>
+        <visual name="ground_visual">
+          <geometry><plane><normal>0 0 1</normal><size>30 30</size></plane></geometry>
+          <material><ambient>0.56 0.59 0.62 1</ambient><diffuse>0.56 0.59 0.62 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <gui>
+      <camera name="user_camera">
+        <pose>-2 -3 3.4 0 0.68 0.92</pose>
+      </camera>
+    </gui>
+    <model name="kotak_depan">
+      <static>true</static>
+      <pose>1.45 0 0.23 0 0 0</pose>
+      <link name="box">
+        <collision name="box_collision"><geometry><box><size>0.40 0.44 0.46</size></box></geometry></collision>
+        <visual name="box_visual">
+          <geometry><box><size>0.40 0.44 0.46</size></box></geometry>
+          <material><ambient>0.84 0.52 0.20 1</ambient><diffuse>0.84 0.52 0.20 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="kotak_kiri">
+      <static>true</static>
+      <pose>2.15 1.10 0.23 0 0 0</pose>
+      <link name="box">
+        <collision name="box_collision"><geometry><box><size>0.40 0.44 0.46</size></box></geometry></collision>
+        <visual name="box_visual">
+          <geometry><box><size>0.40 0.44 0.46</size></box></geometry>
+          <material><ambient>0.22 0.48 0.72 1</ambient><diffuse>0.22 0.48 0.72 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+    <model name="kotak_kanan">
+      <static>true</static>
+      <pose>2.15 -1.10 0.23 0 0 0</pose>
+      <link name="box">
+        <collision name="box_collision"><geometry><box><size>0.40 0.44 0.46</size></box></geometry></collision>
+        <visual name="box_visual">
+          <geometry><box><size>0.40 0.44 0.46</size></box></geometry>
+          <material><ambient>0.28 0.60 0.40 1</ambient><diffuse>0.28 0.60 0.40 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+  </world>
+</sdf>
